@@ -1,0 +1,16 @@
+[package]
+name = "cartonization-engine"
+version = "0.1.0"
+edition = "2021"
+description = "Choose cartons for warehouse orders with a simple 3D layer heuristic"
+license = "MIT"
+
+[lib]
+name = "cartonization"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cartonize"
+path = "src/main.rs"
+
+[dependencies]

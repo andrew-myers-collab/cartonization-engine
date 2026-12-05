@@ -1,0 +1,4 @@
+# Class pairs that must not share a carton (symmetric).
+class_a,class_b
+AEROSOL,FOOD
+LIQUID,FOOD

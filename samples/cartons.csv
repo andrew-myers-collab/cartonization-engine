@@ -1,0 +1,7 @@
+# Synthetic carton set A. Inner sizes in mm, weights in g.
+carton_id,inner_l_mm,inner_w_mm,inner_h_mm,max_weight_g,tare_g
+CTN-XS,150,100,80,3000,80
+CTN-S,200,150,100,5000,150
+CTN-M,300,200,150,10000,250
+CTN-L,400,300,200,15000,400
+CTN-XL,500,400,300,20000,600

@@ -1,0 +1,6 @@
+# Synthetic carton set B (four sizes) for the compare command.
+carton_id,inner_l_mm,inner_w_mm,inner_h_mm,max_weight_g,tare_g
+CTN-B1,250,200,120,6000,200
+CTN-B2,350,250,200,12000,350
+CTN-B3,450,350,250,18000,500
+CTN-B4,600,450,350,25000,800
