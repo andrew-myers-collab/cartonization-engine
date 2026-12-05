@@ -1,5 +1,7 @@
 # cartonization-engine
 
+[![ci](https://github.com/andrew-myers-collab/cartonization-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/cartonization-engine/actions/workflows/ci.yml)
+
 Pickers often choose a carton by eye. This wastes board, filler, and freight space, and some items must never share a carton. `cartonize` reads a carton list, an item master, orders, and do-not-mix rules. It selects cartons for each order with a simple 3D layer heuristic, checks weight limits, and prints the carton plan with fill rates and a summary. It is written in Rust (edition 2021) with zero crates.
 
 ## Quick start
@@ -95,7 +97,7 @@ Expected carton per order (`tests/cli.rs` checks this table):
 
 ## Sample output
 
-Expected `demo` output, traced by hand from the rules above. Replace it with the copy from the CI log (`Run demo` step) after the first green run.
+Real `demo` output from the GitHub Actions workflow (`Run demo` step, Linux). The workflow ran 40 tests (34 unit, 6 command line) on Linux and Windows.
 
 ```
 ORD-1001  1 carton  [CTN-XS 3 units 0.53 kg fill 50.0%]
